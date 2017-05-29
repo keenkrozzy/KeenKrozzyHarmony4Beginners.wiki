@@ -5,19 +5,19 @@ OK. Why are you telling me this?
 Because if you know what OOP means, it will help you get into the right mindset when planning your code.
 
 Here is an example of a something coded in a "procedural" manner:
-`Find car keys`
-`1. Move to Bedroom`
-`2. Search Room`
-`3. if Keys are Found then Go_To_Work and End Find_car_keys`
-`4. Move to Living Room`
-`5. Search Room`
-`6. if Keys are found then Go_To_Work and End Find_car_keys`
-`7. Move to Kitchen`
-`8. Search Room`
-`9. if Keys are Found then Go_To_Work and End Find_car_keys`
-`10. Move to Bathroom`
-`11. Search Room`
-`12. if Keys are Found then Go_To_Work and End Find_car_keys`
+`Find car keys
+1. Move to Bedroom
+2. Search Room
+3. if Keys are Found then Go_To_Work and End Find_car_keys
+4. Move to Living Room
+5. Search Room
+6. if Keys are found then Go_To_Work and End Find_car_keys
+7. Move to Kitchen
+8. Search Room
+9. if Keys are Found then Go_To_Work and End Find_car_keys
+10. Move to Bathroom
+11. Search Room
+12. if Keys are Found then Go_To_Work and End Find_car_keys`
 
 Here is the same example is a OOP manner:
 Class FindCarKeys
