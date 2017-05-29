@@ -1,8 +1,10 @@
 OOP stands for Object-Oriented Programming.
 
-OK. Why are you telling me this?
+### OK. Why are you telling me this?
 
 Because if you know what OOP means, it will help you get into the right mindset when planning your code.
+
+***
 
 Here is an example of a something coded in a "procedural" manner:
 > **Find car keys**
@@ -17,7 +19,11 @@ Here is an example of a something coded in a "procedural" manner:
 > 9. if Keys are Found then Go_To_Work and End Find_car_keys
 > 10. Move to Bathroom
 > 11. Search Room
-> 12. if Keys are Found then Go_To_Work and End Find_car_keys
+> 12. if Keys are Found then Go_To_Work and End Find_car_keys  
+
+Pretty simple right? Just follow the steps. But what if we have more rooms? The number of steps could get very high. What if we want to change it to look for something other than keys?
+
+***
 
 Here is the same example is a OOP manner:
 > _Class_ **FindCarKeys**  
@@ -42,3 +48,5 @@ Here is the same example is a OOP manner:
 > **Every 10 seconds**  
 > 1. if **FindCarKeys.searching** is false and **FindCarKeys.keysFound** is false. . .  
 > 2. then run **FindCarKeys.Search**(a unsearched **room** in **rooms**)  
+
+Now this looks more complicated. Here we are using two objects. The Class Main will start automatically (don't question it).
