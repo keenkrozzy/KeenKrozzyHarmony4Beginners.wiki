@@ -1,6 +1,6 @@
 OOP stands for Object-Oriented Programming.
 
-### OK. Why are you telling me this?
+#### OK. Why are you telling me this?
 
 Because if you know what OOP means, it will help you get into the right mindset when planning your code.
 
@@ -64,7 +64,7 @@ If you decided that you wanted it to be secret and hidden from the five senses y
 
 > private class Something()
 
-### Why did you put parentheses after it? 
+#### Why did you put parentheses after it?
 
 I will get to that later, just know that they're there and they need to be. Pay attention and stop interrupting me.
 
@@ -81,11 +81,11 @@ Now let's see how that would look in a Class. Instead of a decimal, we are going
 
 The squiggly brackets just mean that the code within them belongs to the Class.
 
-You mean curly braces?
+#### You mean curly braces?
 
 Yeah, sure. Whatever.
 
-I thought it was exposed to look like this:
+#### I thought it was exposed to look like this:
 
 > public class Something(){
 >     float X;
@@ -93,7 +93,7 @@ I thought it was exposed to look like this:
 
 Well, for one; It doesn't matter. I like to place my curly braces on a new line because it's easier to understand what's going on when your balls-deep. For two; I think what you meant to say was: "I thought it was supposed to look like this". So, how about we learn how to spell first?
 
-I'm not actually another person. You just pointed out your own spelling mistake.
+#### I'm not actually another person. You just pointed out your own spelling mistake.
 
 Alright Mr. Smart-Ass. It looks like the student has become the teacher. I guess we are done here.
 
