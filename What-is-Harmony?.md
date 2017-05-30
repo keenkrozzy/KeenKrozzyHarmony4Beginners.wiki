@@ -1,1 +1,1 @@
-Here I will explain what Harmony is about.
+Here I will explain what Harmony is about. (And probably offend real programmers by using incorrect terminology.)
