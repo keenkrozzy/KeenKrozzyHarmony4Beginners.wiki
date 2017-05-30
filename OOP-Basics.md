@@ -66,7 +66,7 @@ If you decided that you wanted it to be secret and hidden from the five senses y
 
 ### Why did you put parentheses after it? 
 
-I will get to that later, just know that it's there and it needs to be. Pay attention and stop interrupting me.
+I will get to that later, just know that they're there and they need to be. Pay attention and stop interrupting me.
 
 So let's talk about Fields. Fields are variables that are stored in the Class. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
 
@@ -78,4 +78,22 @@ Now let's see how that would look in a Class. Instead of a decimal, we are going
 > {
 >     float X;
 > }
+
+The squiggly brackets just mean that the code within them belongs to the Class.
+
+You mean curly braces?
+
+Yeah, sure. Whatever.
+
+I thought it was exposed to look like this:
+
+> public class Something(){
+>     float X;
+> }
+
+Well, for one; It doesn't matter. I like to place my curly braces on a new line because it's easier to understand what's going on when your balls-deep. For two; I think what you meant to say was: "I thought it was supposed to look like this". So, how about we learn how to spell first?
+
+I'm not actually another person. You just pointed out your own spelling mistake.
+
+Alright Mr. Smart-Ass. It looks like the student has become the teacher. I guess we are done here.
 
