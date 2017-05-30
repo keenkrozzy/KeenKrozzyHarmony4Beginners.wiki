@@ -1,0 +1,1 @@
+I reckon I should finish explaining the basics. Just not right now. I have a headache and I feel bloated, I don't know. Maybe tonight after work.
