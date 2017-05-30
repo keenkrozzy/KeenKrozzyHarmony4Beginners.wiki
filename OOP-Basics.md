@@ -49,35 +49,45 @@ Pretty simple right? Just follow the steps. But what if we have more rooms? The 
 > 1. if **FindCarKeys.searching** is false and **FindCarKeys.keysFound** is false. . .  
 > 2. then run **FindCarKeys.Search**(a unsearched **room** in **rooms**)  
 
-Now this looks more complicated. Here we are using two "objects". The Class Main will start automatically (don't question it). There is some important bits to understand here:
+Now this looks more complicated. Here we are using two "objects". The Class Main will start automatically (don't question it). Using this logic, it doesn't matter how many rooms we have. And if we wanted to change what we are looking for, we should only need to change a couple lines. And if we wanted to add another task, we would just create another Class and call it.
+
+
+***
+
+### Important bits to understand
+
 * Class
 * Variable
 * Method
 * Parameter
 
 I will explain this as if you are God. This seems reasonable and has little chance of offending anyone.
-As God you decide to create something new. It just starts to exist because you will it. You would also like all of your current things in the universe to be able to see it and interact with it.
+As God you decide to create something **new**. It just starts to exist because you will it. You would also like all of your current things in the universe to be able to see it and interact with it.
 
-> public class Something()
+> **public** class Something()
 
 If you decided that you wanted it to be secret and hidden from the five senses you would say:
 
-> private class Something()
+> **private** class Something()
 
 #### Why did you put parentheses after it?
 
 I will get to that later, just know that they're there and they need to be. Pay attention and stop interrupting me.
 
-So let's talk about Fields. Fields are variables that are stored in the Class. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
+***
+
+### So let's talk about Fields. 
+
+Fields are variables that are stored in the Class. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
 
 > This variable is a decimal with the value of 10.1. I shall name it "X".
 
 Now let's see how that would look in a Class. Instead of a decimal, we are going to make it a "float". A float is just like a decimal. Just don't question it for now. In fact, from now on, when you are thinking of a decimal you are mistaken. You use float.
 
-> public class Something()
-> {
->     float X;
-> }
+> public class Something()  
+> {  
+> &nbsp;&nbsp;&nbsp;&nbsp;float X;  
+> }  
 
 The squiggly brackets just mean that the code within them belongs to the Class.
 
@@ -87,13 +97,13 @@ Yeah, sure. Whatever.
 
 #### I thought it was exposed to look like this:
 
-> public class Something(){
->     float X;
-> }
+> public class Something(){  
+> &nbsp;&nbsp;&nbsp;&nbsp;float X;  
+> }  
 
-Well, for one; It doesn't matter. I like to place my curly braces on a new line because it's easier to understand what's going on when your balls-deep. For two; I think what you meant to say was: "I thought it was supposed to look like this". So, how about we learn how to spell first?
+Well, for one; It doesn't matter. I like to place my curly braces on a new line because it's easier to understand what's going on when you're balls-deep. For two; I think what you meant to say was: "I thought it was _supposed_ to look like this". So, how about we learn how to spell first?
 
 #### I'm not actually another person. You just pointed out your own spelling mistake.
 
-Alright Mr. Smart-Ass. It looks like the student has become the teacher. I guess we are done here.
+Alright Mr. **Smart-Ass**. It looks like the student has become the teacher. I guess we are done here.
 
