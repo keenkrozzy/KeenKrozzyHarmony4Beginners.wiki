@@ -57,8 +57,25 @@ Now this looks more complicated. Here we are using two "objects". The Class Main
 
 I will explain this as if you are God. This seems reasonable and has little chance of offending anyone.
 As God you decide to create something new. It just starts to exist because you will it. You would also like all of your current things in the universe to be able to see it and interact with it.
-public class Something()
+
+> public class Something()
+
 If you decided that you wanted it to be secret and hidden from the five senses you would say:
-private class Something()
+
+> private class Something()
+
+### Why did you put parentheses after it? 
+
+I will get to that later, just know that it's there and it needs to be. Pay attention and stop interrupting me.
+
 So let's talk about Fields. Fields are variables that are stored in the Class. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
-This variable is a decimal with the value of 10.1. I shall name it "X".
+
+> This variable is a decimal with the value of 10.1. I shall name it "X".
+
+Now let's see how that would look in a Class. Instead of a decimal, we are going to make it a "float". A float is just like a decimal. Just don't question it for now. In fact, from now on, when you are thinking of a decimal you are mistaken. You use float.
+
+> public class Something()
+> {
+>     float X;
+> }
+
