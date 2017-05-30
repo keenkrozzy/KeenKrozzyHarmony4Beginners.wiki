@@ -6,7 +6,7 @@ Because if you know what OOP means, it will help you get into the right mindset 
 
 ***
 
-Here is an example of a something coded in a "procedural" manner:
+### Here is an example of a something coded in a "procedural" manner:
 > **Find car keys**
 > 1. Move to Bedroom
 > 2. Search Room
@@ -25,7 +25,7 @@ Pretty simple right? Just follow the steps. But what if we have more rooms? The 
 
 ***
 
-Here is the same example is a OOP manner:
+### Here is the same example in a OOP manner:
 > _Class_ **FindCarKeys**  
 > _variable_ **room**  
 > _variable_ **keysFound**  
@@ -49,4 +49,16 @@ Here is the same example is a OOP manner:
 > 1. if **FindCarKeys.searching** is false and **FindCarKeys.keysFound** is false. . .  
 > 2. then run **FindCarKeys.Search**(a unsearched **room** in **rooms**)  
 
-Now this looks more complicated. Here we are using two objects. The Class Main will start automatically (don't question it).
+Now this looks more complicated. Here we are using two "objects". The Class Main will start automatically (don't question it). There is some important bits to understand here:
+* Class
+* Variable
+* Method
+* Parameter
+
+I will explain this as if you are God. This seems reasonable and has little chance of offending anyone.
+As God you decide to create something new. It just starts to exist because you will it. You would also like all of your current things in the universe to be able to see it and interact with it.
+public class Something()
+If you decided that you wanted it to be secret and hidden from the five senses you would say:
+private class Something()
+So let's talk about Fields. Fields are variables that are stored in the Class. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
+This variable is a decimal with the value of 10.1. I shall name it "X".
