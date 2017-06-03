@@ -1,4 +1,4 @@
-# Welcome to the KeenKrrozyHarmonyLearning wiki!
+# Welcome to the KeenKrozzyHarmony4Beginners wiki!
 
 ## Who are you and what is this?
 
