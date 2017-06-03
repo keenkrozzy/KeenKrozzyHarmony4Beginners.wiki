@@ -143,12 +143,12 @@ Finally, we have:
 This one is easy. You already know this. This a Class that container our Fields and Methods.  
 ### Wait a minute. I thought it was:
 ```csharp
-    public **sealed** class IngredientCount
+    public sealed class IngredientCount
     {
     }
 ```
 OK yeah you caught me. I don't feel like explaining what **sealed** does for two reasons.
-1. Because it would require me to explain inheritance. That's one of those things that might be easy to understand how it works, but hard to understand how to use it. 
+1. Because it would require me to explain **inheritance**. That's one of those things that might be easy to understand how it works, but hard to understand how to use it. 
 2. Because I'm lazy. And I don't feel like working on this Wiki anymore today.
 
 ### But...But what about the rest of the code??? Aren't you going to walk through it?  
