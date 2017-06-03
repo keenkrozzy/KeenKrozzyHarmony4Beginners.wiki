@@ -62,3 +62,30 @@ Now I need to make something crystal clear for any would-be programmers. Studies
 Programming isn't like learning how to use Microsoft Word. You can't just study every part of it and declare that you have mastered it until the next update adds something new. If you want to learn how to program, you need to understand that programming _**IS** learning_. It's impossible to retain knowledge about every little piece of functionality in every Class library known to man. This is because when you are programming, you are creating new classes. Therefor, programming is constantly changing and there is **always more to learn**.  
 
 ![bitmoji](https://render.bitstrips.com/v2/cpanel/10211624-291947202_3-s1-v1.png?transparent=1&palette=1&width=246)  
+
+## So let's start bustin' this code up and get our learn-good hats  
+Yeah that wasn't very funny or witty for a section header. I'll probably edit that later.  
+```csharp
+using System;
+using UnityEngine;
+
+namespace Verse
+{
+}
+```
+**Using** and **namespace** are directly related to the OOP terms **Framework**, **Library**, **API**, and **Interface**.  
+So what do these mean? Well, it depends on who you are talking to. Different companies and programmers love to have slightly different definitions of this stuff. Let's look at Java and C#  
+> **Java** = The **Java Class Library**.  
+> The **Java Class Library** is seperated into four _editions_.  
+> Each _edition_ supports a collection of **Java APIs**.  
+> A **Java API** is made up of _Java Packages_.  
+> A _Java Package_ is made up of related **Java Interfaces**.  
+> A **Java Interface** is made up of **Classes** that work together to serve a purpose.  
+
+> **.NET Framework** = The **Framework Class Library** and The **Base Class Library**  
+> The **Class Libraries** are made up of a hierarchy of **namespaces**.  
+> A **namespace** is a collection of **Classes** that work together to serve a purpose.  
+> A **namespace** can have another **namespace** inside of it.  
+> A collection of **namespaces** in .Net is often labeled as an **API** and/or a **SDK**.  
+> A **PCL** is an **API/Interface/Library** that is meant to provide a intersection between different platforms that are using the **.Net Framework**.  
+> A **(insert random acronym)** is a **(insert random verb)** using **(redefine something in your own words)** because **(Microsoft handles documentation standards as well as the Church has handled versions of the Bible.)**  
