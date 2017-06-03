@@ -85,7 +85,8 @@ So what do these mean? Well, it depends on who you are talking to. Different com
 > **.NET Framework** = The **Framework Class Library** and The **Base Class Library**  
 > The **Class Libraries** are made up of a hierarchy of **namespaces**.  
 > A **namespace** is a collection of **Classes** that work together to serve a purpose.  
-> A **namespace** can have another **namespace** inside of it.  
+> A **namespace** can have one or more **namespaces** inside of it.  
+> A **namespace** can _require_ another **namespace** without being inside it or containing it.  
 > A collection of **namespaces** in .Net is often labeled as an **API** and/or a **SDK**.  
 > A **PCL** is an **API/Interface/Library** that is meant to provide a intersection between different platforms that are using the **.Net Framework**.  
 > A **(insert random acronym)** is a **(insert random verb)** using **(redefine something in your own words)** because **(Microsoft handles documentation standards as well as the Church has handled versions of the Bible.)**  
