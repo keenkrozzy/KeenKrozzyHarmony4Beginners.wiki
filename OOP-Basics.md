@@ -78,11 +78,11 @@ I will get to that later, just know that they're there and they need to be. Pay 
 
 ### So let's talk about Fields. 
 
-Fields are variables that are stored in the Class. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
+**Fields** are variables that are stored in the **Class**. I am going to assume that you understand basic algebra. It's the same concept. When you say X = 10.1, you are actually saying:
 
 > This variable is a decimal with the value of 10.1. I shall name it "X".
 
-Now let's see how that would look in a Class. Instead of a decimal, we are going to make it a "float". A float is just like a decimal. Just don't question it for now. In fact, from now on, when you are thinking of a decimal you are mistaken. You use float.
+Now let's see how that would look in a Class. Instead of a decimal, we are going to make it a "float". A **float** is just like a decimal. Just don't question it for now. In fact, from now on, when you are thinking of a decimal you are mistaken. You use **float**.
 
 > public class Something()  
 > {  
