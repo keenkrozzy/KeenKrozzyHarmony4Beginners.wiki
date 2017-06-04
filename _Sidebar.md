@@ -1,1 +1,8 @@
-[CornHub](http://corn-hub.blogspot.com/)
+[Home](https://github.com/keenkrozzy/KeenKrozzyHarmony4Beginners/wiki)
+[Home]
+[Home]
+[Home]
+[Home]
+[Home]
+[Home]
+[Home]
