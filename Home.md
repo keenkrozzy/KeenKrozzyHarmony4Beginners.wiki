@@ -6,7 +6,9 @@ My name is KeenKrozzy and I am a self-taught programming amature. This is my att
 
 ## Why would I listen to a "self-taught programming amature"?
 
-Well, you probably shouldn't. However, if you struggle to understand programming articles because they use big words from their big programming degrees, then maybe my explanations will make more sense.  ![bitmoji](https://render.bitstrips.com/v2/cpanel/10136854-291947202_3-s1-v1.png?transparent=1&palette=1&width=246)
+Well, you probably shouldn't. However, if you struggle to understand programming articles because they use big words from their big programming degrees, then maybe my explanations will make more sense.  
+
+![bitmoji](https://render.bitstrips.com/v2/cpanel/10136854-291947202_3-s1-v1.png?transparent=1&palette=1&width=246)
 
 
 
