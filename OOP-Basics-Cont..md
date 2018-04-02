@@ -116,7 +116,7 @@ However, before we can even know what `System` is, it needs to be **referenced**
 ### WTF MAN? You just threw two new terms at me without any warning!
 Alright, alright, Let's just be cool. OK? _Be cool._  
 These ones are super easy to explain.
-* An **IDE** is the Program that you are using to . . . program. Some popular ones are _Visual Studio_, _Xamarin_, and _MonoDevelope_. Some programmers live and die by their **IDE**. Other programmers like to have _pissing contests_ to see who can use the most bare and featureless **IDE**. You just need to understand one thing: **(Shit, Ass, Penis)** The more features an **IDE** has, the more potential you have to screw things up and not know how you did it.
+* An **IDE** is the Program that you are using to . . . program. Some popular ones are _Visual Studio_, _Xamarin_, and _MonoDevelope_. Some programmers live and die by their **IDE**. Other programmers like to have _pissing contests_ to see who can use the most bare and featureless **IDE**. You just need to understand one thing: The more features an **IDE** has, the more potential you have to screw things up and not know how you did it.
 * **Library** projects in **.NET** are compiled into **DLL** files. In your **IDE**, you literally tell your project to **reference** the **DLL** file that contains the **namespace**. For example; The **Rimworld** and **Verse namespaces** are in the _Assembly-CSharp.dll_ file in your Rimworld installation directory.
 
 OK so let's look at the next line.  
