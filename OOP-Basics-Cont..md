@@ -151,4 +151,4 @@ OK yeah you caught me. I don't feel like explaining what **sealed** does for two
 2. Because I'm lazy. And I don't feel like working on this Wiki anymore today.
 
 ### But...But what about the rest of the code??? Aren't you going to walk through it?  
-Well yes! Just give me a moment... Hey does this rag smell like chloroform?
+Well yes! Just not on this page... Because it is already long enough. Also I have no more time today.
