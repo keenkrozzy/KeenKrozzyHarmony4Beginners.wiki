@@ -101,7 +101,7 @@ Yeah, sure. Whatever.
 > &nbsp;&nbsp;&nbsp;&nbsp;float X;  
 > }  
 
-Well, for one; It doesn't matter. I like to place my curly braces on a new line because it's easier to understand what's going on when you're balls-deep. For two; I think what you meant to say was: "I thought it was _supposed_ to look like this". So, how about we learn how to spell first?
+Well, for one; It doesn't matter. I like to place my curly braces on a new line because it's easier to understand what's going on when you're knee-deep in code. For two; I think what you meant to say was: "I thought it was _supposed_ to look like this". So, how about we learn how to spell first?
 
 #### I'm not actually another person. You just pointed out your own spelling mistake.
 
