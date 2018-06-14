@@ -1,4 +1,4 @@
-I have returned To continue my teaching. I had like three **real** strangers tell me the OOP Basics really helped them. That's makes me feel happy. They say helping others will make you happier than being rich. However, if you believe that then you're pretty gullible. I bought a $400 gold Seiko Kinetic-charging watch for myself last Christmas and that brings me a crap load of happiness... Now people are kinder towards me when I wear it too. Humans are strange.
+I have returned to continue my teaching. I had like three **real** strangers tell me the OOP Basics really helped them. That's makes me feel happy. They say helping others will make you happier than being rich. However, if you believe that then you're pretty gullible. I bought a $400 gold Seiko Kinetic-charging watch for myself last Christmas and that brings me a crap load of happiness... Now people are kinder towards me when I wear it too. Humans are strange.
 
 ## Let's look at some code.
 
